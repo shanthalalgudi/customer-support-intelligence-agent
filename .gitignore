@@ -1,0 +1,30 @@
+# In VS Code, create new file: .gitignore
+```
+
+Add this content:
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated outputs (optional - keep or ignore)
+ticket_analysis_*.txt
+executive_summary_*.md
+
+# API Keys
+.env
+*.key

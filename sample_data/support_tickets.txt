@@ -1,0 +1,67 @@
+TICKET-001 | 2024-02-13 09:15 | john.smith@email.com
+Subject: Can't log into my account
+Priority: High
+Message: I've been trying to log in for the past 30 minutes and keep getting "invalid password" even though I know it's correct. This is urgent - I have a client meeting in 1 hour and need to access the dashboard. Please help ASAP!
+
+---
+
+TICKET-002 | 2024-02-13 09:23 | sarah.johnson@company.com
+Subject: Question about pricing
+Priority: Medium
+Message: Hi, I'm currently on the Starter plan ($29/month) and wondering what features I'd get if I upgrade to Pro. Also, is there a discount for annual billing? Thanks!
+
+---
+
+TICKET-003 | 2024-02-13 09:45 | mike.chen@tech.io
+Subject: Feature request - export to CSV
+Priority: Low
+Message: Love your product! Would be great if we could export reports to CSV format instead of just PDF. Our team needs to analyze the data in Excel. Any plans to add this?
+
+---
+
+TICKET-004 | 2024-02-13 10:12 | angry.customer@domain.com
+Subject: Charged twice this month!!!
+Priority: High
+Message: I just checked my credit card and you charged me TWICE for my subscription this month. $99 on Feb 1st and another $99 on Feb 5th. This is unacceptable. I want an immediate refund and explanation. I've been a customer for 2 years and never had this issue.
+
+---
+
+TICKET-005 | 2024-02-13 10:30 | help@startup.com
+Subject: How to add team members?
+Priority: Medium
+Message: We just upgraded to the Team plan and I'm trying to add 3 new users but can't figure out where to do this in the dashboard. I've looked everywhere. Can you send me a quick guide?
+
+---
+
+TICKET-006 | 2024-02-13 11:05 | data.team@analytics.com
+Subject: API rate limit error
+Priority: High
+Message: Our integration started throwing "429 Rate Limit Exceeded" errors this morning around 8am. We're on the Enterprise plan which should have unlimited API calls. This is breaking our production pipeline. Error code: API_LIMIT_2024_ERR. Need immediate assistance.
+
+---
+
+TICKET-007 | 2024-02-13 11:20 | newuser@example.com
+Subject: Welcome email never arrived
+Priority: Low
+Message: I signed up 2 days ago but never received the welcome email with setup instructions. Checked spam folder too. Can you resend it? My email is newuser@example.com
+
+---
+
+TICKET-008 | 2024-02-13 11:45 | security@corp.com
+Subject: URGENT - Unauthorized access detected
+Priority: Critical
+Message: We detected unauthorized login attempts to our account from IP 185.220.101.52 (Russia) at 3am this morning. Need to immediately review security logs and determine if any data was accessed. Please escalate to security team NOW.
+
+---
+
+TICKET-009 | 2024-02-13 12:10 | happy.user@business.net
+Subject: Just wanted to say thanks!
+Priority: Low
+Message: No issue here - just wanted to let you know that your customer support has been amazing. Jessica helped me migrate our data last week and it went perfectly. Keep up the great work!
+
+---
+
+TICKET-010 | 2024-02-13 12:35 | integration@devteam.io
+Subject: Webhook not firing for new events
+Priority: Medium
+Message: We set up a webhook to listen for "user.created" events but it's not triggering. Tested with webhook.site and the endpoint is working fine. Is there a delay in webhook delivery or do we need to configure something else?
